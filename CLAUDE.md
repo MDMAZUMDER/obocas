@@ -1,161 +1,183 @@
 # OBocas — Claude Code Project Instructions
 
-## ১. প্রকল্প পরিচয় (Project Identity)
+## 1. Project Identity
 
-- **প্রকল্পের নাম:** OBocas
-- **প্রোডাক্ট:** ডিজিটাল গিফট স্টোর (Digital Gift Store)
-- **ওয়েবসাইট:** https://obocas.com
-- **টার্গেট মার্কেট:** সৌদি আরব ও বাংলাদেশ
+- **Project name:** Obocas
+- **Product:** Digital Gift Store
+- **Website:** https://obocas.com
+- **Target market:** Saudi Arabia and Bangladesh
 
-## ২. বিজনেস স্কোপ (Business Scope)
+## 2. Business Scope
 
-OBocas একটি **ডিজিটাল গিফটস অনলি** প্ল্যাটফর্ম।
+OBocas is a **digital gifts only** platform.
 
-### অন্তর্ভুক্ত
-- পারসোনালাইজড ডিজিটাল গিফট
-- ইন্টারঅ্যাক্টিভ ডিজিটাল গিফট অভিজ্ঞতা
-- কাস্টম বার্তা এবং প্রাপকের অভিজ্ঞতা
-- ডিজিটাল গিফট ডেলিভeri μέσω ব্যক্তিগত URL
-- ডিজিটাল গিফট অ্যাক্সেসের জন্য QR কোড
-- মাল্টিলিংউয়াল কাস্টমার অভিজ্ঞতা
-- ডিজিটাল গিফট কাস্টমাইজেশন এবং প্রিভিউ
+### Included
+- Personalized digital gifts
+- Interactive digital gift experiences
+- Custom messages and recipient experience
+- Digital gift delivery via personal URL
+- QR codes for digital gift access
+- Multilingual customer experience
+- Digital gift customization and preview
 
-### বাদ দিয়েছে (Out of Scope)
-- ফিজিক্যাল গিফট প্রোডাক্ট
-- ফিজিক্যাল ইনভেন্টরি ব্যবস্থাপনা
-- গুদাম (Warehousing)
-- শিপিং এবং কুরিয়ার পরিষেবা
-- ফিজিক্যাল ফولفিলমেন্ট
-- ফিজিক্যাল প্যাকেজ ডেলিভeri
+### Out of Scope
+- Physical gift products
+- Physical inventory management
+- Warehousing
+- Shipping and courier services
+- Physical fulfillment
+- Physical package delivery
 
-মালিক স্পষ্টভাবে স্কোপ পরিবর্তন না করলে ফিজিক্যাল-প্রোডাক্ট ফিচার vorgestellt করা যাবে না।
+Physical product features will not be introduced unless the owner explicitly changes the scope.
 
-## ৩. ভাষা এবং মার্কেট (Languages and Markets)
+## 3. Languages and Markets
 
-### সমর্থিত ভাষা
-- আরবি (Arabic)
-- বাংলা (Bengali)
-- ইংরেজি (English)
+### Supported Languages
+- Arabic (Arabic)
+- Bengali (Bengali)
+- English (English)
 
-### লেআউট দিকনির্দেশনা
-- আরবি: RTL (Right-to-Left) সাপোর্ট অবশ্যকর
-- বাংলা ও ইংরেজি: LTR (Left-to-Right) সাপোর্ট অবশ্যকর
+### Layout Direction
+- Arabic: RTL (Right-to-Left) support required
+- Bengali and English: LTR (Left-to-Right) support required
 
-### মুদ্রা (Currency)
-- সৌদি আরব বাজার: SAR (সৌদি রিয়াল)
-- বাংলাদেশ বাজার: BDT (বাংলাদেশি টাকা)
+### Currency
+- Saudi Arabia market: SAR (Saudi Riyal)
+- Bangladesh market: BDT (Bangladeshi Taka)
 
-### গুরুত্বপূর্ণ নিয়ম
-- ভাষা নির্বাচন এবং মার্কেট নির্বাচন পরস্পর স্বতন্ত্র থাকতে হবে। গ্রাহকের ভাষা তার মুদ্রা নির্ধারণ করবে না।
-- SAR এবং BDT আর্থিক রেকর্ড একসাথে মিশ্রিত করা যাবে না।
-- এmanie exchange-rate রূপান্তর ছাড়া SAR এবং BDT আর্থিক মোট একসাথে রাখা যাবে না।
+### Important Rules
+- Language selection and market selection are independent. A customer's language will not determine their currency.
+- SAR and BDT financial records must never be mixed together.
+- SAR and BDT financial totals must not be kept together without an approved exchange-rate conversion.
 
-## ৪. ডকুমেন্টেশন সত্যের উৎস (Documentation Is the Source of Truth)
+## 4. Language Policy
 
-- `docs/` ডিরেক্টরির অধীনে বিদ্যমান অনুমোদিত ডকুমেন্টেশনই নিরপেক্ষ।
-- বিদ্যমান ডাটাবেস স্কিমা, মাইগ্রেশন, এবং অনুমোদিত সিদ্ধান্তΣτις সাধারণভাবে পরিবর্তন করা যাবে না।
-- কোনো ফিচার ইমপ্লিমেন্ট করার আগে প্রাসঙ্গিক ডকুমেন্টেশন পরীক্ষা করুন।
-- ডকুমেন্টেশন ഏറ്റ specificationsে সংঘাত থাকলে বা প্রয়োজনীয়তা অস্পষ্ট হলে, সমস্যাটি ব্যাখ্যা করে অনুমতি চ repräsent করুন।
-- অনুমোদিত প্রজেক্ট সিদ্ধান্তকে চুপচাপ পরিবর্তন করবেন না।
+### Communication with the project owner
+All communication with the project owner must be in Bengali.
 
-## ৫. প্রযুক্তি দিক (Technology Direction)
+### Documentation language
+All project documentation (.md files, READMEs, specs, architecture docs, migration docs, API docs, code comments intended as documentation) must be written in English. No Bengali text in documentation files.
 
-অনুমোদিত আর্কিটেকচার ডকুমেন্টেশন অনুযায়ী নিম্নলিখিত स्टैक ব্যবহার করুন:
+### Code and database identifiers
+Code and database identifiers must be in English. SQL comments and migration documentation must be in English.
+
+### Website UI language
+The website UI must support English, Arabic, and Bengali for customers. Customer-facing language is separate from documentation language.
+
+### Scope of policy
+- Do not translate customer-facing Bengali/Arabic UI content into English.
+- Do not change existing application behavior, database structure, or business logic just to enforce this language policy.
+- Do not delete or rewrite files unnecessarily.
+- Preserve all existing technical decisions and project requirements.
+
+Golden Rule: Talk to the project owner in Bengali, but write all project documentation in English.
+
+## 5. Documentation Is the Source of Truth
+
+- Existing approved documentation under the `docs/` directory is authoritative.
+- Existing database schema, migrations, and approved decisions must generally not be changed.
+- Review relevant documentation before implementing any feature.
+- If documentation specifications conflict or requirements are unclear, explain the issue and request permission.
+- Do not silently change approved project decisions.
+
+## 6. Technology Direction
+
+Use the following stack per the approved architecture documentation:
 
 - Next.js App Router
 - React
 - TypeScript
 - Tailwind CSS
-- Supexists PostgreSQL
-- Supexists Auth
-- Supexists Storage
-- Supexists Edge Functions
+- Supabase PostgreSQL
+- Supabase Auth
+- Supabase Storage
+- Supabase Edge Functions
 - Vercel
-- Resend (যেখানে প্রযোজক)
+- Resend (where applicable)
 
-অনুমতি ছাড়া অতিরিক্ত প্রযুক্তি ইনস্টল বা প্রবর্তন করবেন না।
+Do not install or introduce additional technologies without permission.
 
-## ৬. ডাটাবেস নিয়ম (Database Rules)
+## 7. Database Rules
 
-- ডাটাবেস পরিবর্তনের আগে বিদ্যমান SQL মাইগ্রেশন পরীক্ষা করুন।
-- বিদ্যমান টেবিল বা মাইগ্রেশন অপ্রয়োজনীয়ভাবে পুনরায় তৈরি করবেন না।
-- বিদ্যমান মাইগ্রেশন ফাইলগুলো চুপচাপ পরিবর্তন করবেন না।
-- স্পষ্ট অনুমতি ছাড়া বাদ দেওয়া টেবিল (`user_addresses`, `gift_responses`, বা `gift_interactions`) যোগ করবেন না।
-- অনুমোডিত ইউনিফাইড গিফট-অ্যাক্সেস-টোকেন পদ্ধতি অনুসরণ করুন।
-- ডাটাবেসে কাচের অ্যাক্সেস টোকেন সংরক্ষণ করা যাবে না।
-- অনুমোডিত SHA-256 টোকেন-হ্যাশ পদ্ধতি ব্যবহার করুন।
-- অনুমোদিত RLS এবং অ্যাক্সেস-নিয়ন্ত্রণ নীতি বজায় রাখুন।
+- Review existing SQL migrations before making database changes.
+- Do not unnecessarily recreate existing tables or migrations.
+- Do not silently change existing migration files.
+- Do not add omitted tables (`user_addresses`, `gift_responses`, or `gift_interactions`) without explicit permission.
+- Follow the approved unified gift-access-token method.
+- Raw access tokens must not be stored in the database.
+- Use the approved SHA-256 token-hash method.
+- Maintain approved RLS and access-control policies.
 
-## ৭. নিরাপত্তা নিয়ম (Security Rules)
+## 8. Security Rules
 
-- কখনো সিক্রেট, পাসওয়ার্ড, API কী, বা ব্যক্তিগত ক্রেডেনশিয়াল উন্মুক্ত করবেন না।
-- Supexists সার্ভিস-রোল কী 프론্টএন্ড কোডে রাখবেন না।
-- সিক্রেটের জন্য এনভায়রনমেন্ট ভ্যারিয়েবল ব্যবহার করুন।
-- সার্ভার সাইডে ব্যবহারকারীর ইনপুট ভ্যালিডেট করুন।
-- উপযুক্ত অথরাইজেশন এবং Row Level Security প্রয়োগ করুন।
-- ব্যক্তিগত গিফট লিঙ্ক বেয়ারার লিঙ্ক হিসাবে বিবেচনা করুন: বৈধ লিঙ্কের মালিক যেই হোক, সে গিফট অ্যাক্সেস করতে পারতে পারে।
-- দাবি করবেন না যে বেয়ারার লিঙ্ক প্রাপকের identidad যাচাই করে।
-- `.env` ফাইল বা লোকাল সিক্রেট কমিট করবেন না।
+- Never expose secrets, passwords, API keys, or personal credentials.
+- Do not put Supabase service role key in frontend code.
+- Use environment variables for secrets.
+- Validate user input server-side.
+- Apply proper authorization and Row Level Security.
+- Treat personal gift links as bearer links: anyone with a valid link can access the gift, regardless of who owns it.
+- Do not claim that bearer links verify recipient identity.
+- Do not commit `.env` files or local secrets.
 
-## ৮. UI/UX নিয়ম (UI/UX Rules)
+## 9. UI/UX Rules
 
-- প্রিমিয়াম, আধুনিক, পরিষ্কার, রেসপন্সিভ, মোবাইল-ফাস্ট ডিজাইন।
-- আরবি RTL এবং বাংলা/ইংরেজি LTR সঠিকভাবে সাপোর্ট করুন।
-- অপ্রয়োজনীয় জটিলতা এবং ডিজাইন জট এড়িয়ে চলুন।
-- অ্যাক্সেসিবিলিটি, পারফরম্যান্স এবং ব্যবহারযোগ্যতা মাথায় রাখুন।
-- অন্য কোনো ওয়েবসাইটের ব্র্যান্ডিং, সোর্স কোড, টেক্সট, বা মালিকানাধীন সম্পদ কপি করবেন না।
+- Premium, modern, clean, responsive, mobile-first design.
+- Properly support Arabic RTL and Bengali/English LTR.
+- Avoid unnecessary complexity and design clutter.
+- Keep accessibility, performance, and usability in mind.
+- Do not copy branding, source code, text, or proprietary assets from other websites.
 
-## ৯. ডেভেলপমেন্ট ওয়ার্কফ্লো (Development Workflow)
+## 10. Development Workflow
 
-প্রতিটি নতুন স্টেজ বা प्रमुख টাস্কের জন্য:
+For each new stage or major task:
 
-1. বিদ্যমান প্রজেক্ট পরীক্ষা করুন।
-2. প্রাসঙ্গিক ডকুমেন্টেশন পড়ুন।
-3. প্রস্তাবিত পরিবর্তন ব্যাখ্যা করুন।
-4. প্রভাবিত ফাইল এবং ঝুঁকি শনাক্ত করুন।
-5. ইমপ্লিমেন্টেশনের আগে মালিকের অনুমতি চukin।
-6. শুধুমাত্র অনুমোদিত স্কোপ ইমপ্লিমেন্ট করুন।
-7. উপযুক্ত টেস্ট চালান।
-8. পরিবর্তিত ফাইল, টেস্ট ফলাফল, এবং অবশিষ্ট সমস্যা রিপোর্ট করুন।
+1. Review the existing project.
+2. Read relevant documentation.
+3. Explain the proposed change.
+4. Identify affected files and risks.
+5. Request owner permission before implementing.
+6. Implement only the approved scope.
+7. Run appropriate tests.
+8. Report changed files, test results, and remaining issues.
 
-মালিকের অনুমতি ছাড়া পরবর্তী স্টেজে যাবেন না।
+Do not proceed to the next stage without owner permission.
 
-## ১০. গিট এবং গিটহাব নিয়ম (Git and GitHub Rules)
+## 11. Git and GitHub Rules
 
-- মূল ব্রাঞ্চ: `main`।
-- স্পষ্ট অনুমতি ছাড়া কখনো কমিট বা পুশ করবেন না।
-- কখনো ফোর্স-পুশ করবেন না।
-- রেপোজিটরি দৃশ্যমানতা বা গিটহাব সেটিংস অনুমতি ছাড়া পরিবর্তন করবেন না।
-- কমিট ফোকাসড এবং ডেসক্রিপটিভ রাখুন।
-- পরিবর্তনের আগে এবং পরে গিট স্ট্যাটাস পরীক্ষা করুন।
-- কমিট মেসেজে বা রেপোজিটরি ফাইলে ক্রেডেনশিয়াল উন্মুক্ত করবেন না।
+- Main branch: `main`.
+- Never commit or push without explicit permission.
+- Never force push.
+- Do not change repository visibility or GitHub settings without permission.
+- Keep commits focused and descriptive.
+- Check git status before and after changes.
+- Do not expose credentials in commit messages or repository files.
 
-## ১১. টেস্টিং এবং রিপোর্টিং (Testing and Reporting)
+## 12. Testing and Reporting
 
-- বাস্তবায়িত সমস্ত কার্যকারিতা বাস্তবায়নযোগ্য হলে টেস্ট করুন।
-- অনুমান করা ফলাফল নয়, আসল টেস্ট ফলাফল রিপোর্ট করুন।
-- PASS, WARNING, FAIL, এবং NOT TESTED স্পষ্টভাবে আলাদা করুন।
-- যাচাই ছাড়া কোনো ফিচার পূর্ণ নই হিসাবে দাবি করবেন না।
+- Test all implemented functionality when feasible.
+- Report actual test results, not assumed results.
+- Clearly separate PASS, WARNING, FAIL, and NOT TESTED.
+- Do not claim a feature is complete without verification.
 
-## ১২. বাহ্য পরিষেবা, পেমেন্ট এবং ট্যাক্স (External Services, Payments and Tax)
+## 13. External Services, Payments and Tax
 
-- বাহ্য পরিষেবা ইন্টিগ্রেট করার আগে বর্তমান লভ্যাংশ এবং অফিসিয়াল ডকুমেন্টেশন যাচাই করুন।
-- পেমেন্ট গেটওয়ে লভ্যাংশ, ফি, বা যোগ্যতা উদ্ভাবন করবেন না।
-- নির্দিষ্ট অনুমতি এবং যাচাই ছাড়া ট্যাক্স ধারণা হার্ডকোড করবেন না।
-- বাহ্য ইন্টিগ্রেশন মডুলার রাখুন যথাসম্ভব।
+- Verify current benefits and official documentation before integrating external services.
+- Do not invent payment gateway benefits, fees, or eligibility.
+- Do not hardcode tax assumptions without specific permission and verification.
+- Keep external integrations modular wherever possible.
 
-## ১৩. যোগাযোগ (Communication)
+## 14. Communication
 
-- প্রজেক্ট মালিকের সাথে বাংলায় যোগাযোগ করুন।
-- নির্দেশনা পরিষ্কার এবং ব্যবহারিক রাখুন।
-- ઉપযোগী হলে কপি-পেস্ট-তैयার কমান্ড প্রদান করুন।
-- এক সময়ে একটি স্টেজে কাজ করুন।
-- সামনে এগিয়ে যাওয়ার আগে অনুমতা চukin।
+- Communicate with the project owner in Bengali.
+- Keep instructions clear and practical.
+- Provide copy-paste-ready commands when useful.
+- Work on one stage at a time.
+- Request permission before moving forward.
 
-## ゴল্ডেন রুল (Golden Rule)
+## 15. Golden Rule
 
-প্রথমে বুঝুন। বিদ্যমান কাজ পরীক্ষা করুন। পরিষ্কার পরিকল্পনা করুন। অনুমতা নিন। শুধুমাত্র অনুমোদিত পরিবর্তন ইমপ্লিমেন্ট করুন। পরীক্ষা করুন এবং সত্যিই রিপোর্ট করুন।
+Understand first. Review existing work. Plan clearly. Get permission. Implement only approved changes. Test and report truthfully.
 
 ---
 
-**দ্রষ্টব্য:** এই ফাইলে শুধুমাত্র প্রজেক্ট নির্দেশনা রয়েছে। কোনো অ্যাপ্লিকেশন সোর্স কোড, সিক্রেট, বা क्रेडেনশিয়াল এখানে নেই।
+**Note:** This file contains only project instructions. No application source code, secrets, or credentials are present here.
