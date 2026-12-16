@@ -19,6 +19,7 @@ out/
 .cache/
 .turbo/
 coverage/
+tsconfig.tsbuildinfo
 
 # Logs
 *.log
